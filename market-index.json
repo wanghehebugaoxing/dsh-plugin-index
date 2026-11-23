@@ -125,111 +125,6 @@
       }
     },
     {
-      "name": "dsh-context",
-      "title": {
-        "en": "dsh-context",
-        "zh-cn": "dsh-context"
-      },
-      "versions": [
-        {
-          "version": "0.83.1",
-          "publishTimestamp": 1794392331,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
-          }
-        }
-      ],
-      "metadata": {
-        "category": "ui",
-        "keywords": [],
-        "labels": [
-          "verified"
-        ],
-        "sortKeys": {}
-      },
-      "description": {
-        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
-        "zh-cn": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves."
-      },
-      "author": "bowenliang123",
-      "repository": {
-        "url": "https://github.com/bowenliang123/dsh-context"
-      }
-    },
-    {
-      "name": "@jayyuen66/dsh-danger-guard",
-      "title": {
-        "en": "@jayyuen66/dsh-danger-guard",
-        "zh-cn": "@jayyuen66/dsh-danger-guard"
-      },
-      "versions": [
-        {
-          "version": "0.1.11",
-          "publishTimestamp": 1794224183,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "^0.2.1-rc.3"
-          }
-        }
-      ],
-      "metadata": {
-        "category": "guard",
-        "keywords": [],
-        "labels": [
-          "verified"
-        ],
-        "sortKeys": {}
-      },
-      "description": {
-        "en": "dsh 插件：危险命令物理拦截（git --no-verify / rm -rf / curl|sh / dev server）+ 首次编辑事实强制门（gateguard 移植，ECC MIT）",
-        "zh-cn": "dsh 插件：危险命令物理拦截（git --no-verify / rm -rf / curl|sh / dev server）+ 首次编辑事实强制门（gateguard 移植，ECC MIT）"
-      },
-      "author": "JayYuen",
-      "repository": {
-        "url": "https://github.com/JayYuen666/dsh-danger-guard"
-      }
-    },
-    {
-      "name": "@jayyuen66/dsh-lesson-loop",
-      "title": {
-        "en": "@jayyuen66/dsh-lesson-loop",
-        "zh-cn": "@jayyuen66/dsh-lesson-loop"
-      },
-      "versions": [
-        {
-          "version": "0.1.8",
-          "publishTimestamp": 1794224183,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "^0.2.1-rc.3"
-          }
-        }
-      ],
-      "metadata": {
-        "category": "guard",
-        "keywords": [],
-        "labels": [
-          "verified"
-        ],
-        "sortKeys": {}
-      },
-      "description": {
-        "en": "Self-evolution lesson loop for dsh: unified lesson bus (danger-guard / quality-gate / session-rescue reporters) + rule cards with human-confirmed promotion, violation/suppressed measurement, and decay. Host half provides the 'lessonLoop' service; client half renders the review card.",
-        "zh-cn": "Self-evolution lesson loop for dsh: unified lesson bus (danger-guard / quality-gate / session-rescue reporters) + rule cards with human-confirmed promotion, violation/suppressed measurement, and decay. Host half provides the 'lessonLoop' service; client half renders the review card."
-      },
-      "author": "JayYuen",
-      "repository": {
-        "url": "https://github.com/JayYuen666/dsh-lesson-loop"
-      }
-    },
-    {
       "name": "@liustack/modsearch",
       "title": {
         "en": "@liustack/modsearch",
@@ -419,38 +314,6 @@
       }
     },
     {
-      "name": "dsh-image-gen",
-      "title": {
-        "en": "dsh-image-gen",
-        "zh-cn": "dsh-image-gen"
-      },
-      "versions": [
-        {
-          "version": "0.11.1",
-          "publishTimestamp": 1794400256,
-          "source": {
-            "type": "npm"
-          }
-        }
-      ],
-      "metadata": {
-        "category": "ui",
-        "keywords": [],
-        "labels": [
-          "verified"
-        ],
-        "sortKeys": {}
-      },
-      "description": {
-        "en": "Bring ChatGPT-like image generation to DeepSeek Harness — Gemini, OpenAI, Seedream, DashScope, local ComfyUI & more.",
-        "zh-cn": "Bring ChatGPT-like image generation to DeepSeek Harness — Gemini, OpenAI, Seedream, DashScope, local ComfyUI & more."
-      },
-      "author": "shanliuling",
-      "repository": {
-        "url": "https://github.com/shanliuling/dsh-image-gen"
-      }
-    },
-    {
       "name": "@jayyuen66/dsh-quality-gate",
       "title": {
         "en": "@jayyuen66/dsh-quality-gate",
@@ -493,8 +356,8 @@
       },
       "versions": [
         {
-          "version": "2.4.2",
-          "publishTimestamp": 1794227150,
+          "version": "2.4.3",
+          "publishTimestamp": 1795165257,
           "source": {
             "type": "npm"
           }
@@ -509,8 +372,8 @@
         "sortKeys": {}
       },
       "description": {
-        "en": "Enhanced DSH rotakit: rate limiting, cooldown caps, channel dedup, model sync. Based on 2861292267/DSH-Official-WorkBuddy-Credit-Proxy.",
-        "zh-cn": "Enhanced DSH rotakit: rate limiting, cooldown caps, channel dedup, model sync. Based on 2861292267/DSH-Official-WorkBuddy-Credit-Proxy."
+        "en": "WBapi · Enhanced DSH rotakit: rate limiting, cooldown caps, channel dedup, model sync. Based on 2861292267/DSH-Official-WorkBuddy-Credit-Proxy.",
+        "zh-cn": "WBapi · Enhanced DSH rotakit: rate limiting, cooldown caps, channel dedup, model sync. Based on 2861292267/DSH-Official-WorkBuddy-Credit-Proxy."
       },
       "author": "XDTrees (upstream); adapted by 2861292267",
       "repository": {
@@ -549,41 +412,6 @@
       },
       "repository": {
         "url": "https://github.com/zfdx123/dsh-atelier"
-      }
-    },
-    {
-      "name": "dsh-video-gen",
-      "title": {
-        "en": "dsh-video-gen",
-        "zh-cn": "dsh-video-gen"
-      },
-      "versions": [
-        {
-          "version": "0.2.4",
-          "publishTimestamp": 1794401199,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.5-rc.1 <0.3.0"
-          }
-        }
-      ],
-      "metadata": {
-        "category": "core",
-        "keywords": [],
-        "labels": [
-          "verified"
-        ],
-        "sortKeys": {}
-      },
-      "description": {
-        "en": "Bring text-to-video and image-to-video generation to DeepSeek Harness — DashScope Wanx, Volcengine/Doubao Seedance, Google Veo, OpenAI Sora & compatible relays.",
-        "zh-cn": "Bring text-to-video and image-to-video generation to DeepSeek Harness — DashScope Wanx, Volcengine/Doubao Seedance, Google Veo, OpenAI Sora & compatible relays."
-      },
-      "author": "Yang-wudi",
-      "repository": {
-        "url": "https://github.com/Yang-wudi/dsh-video-gen"
       }
     },
     {
@@ -629,8 +457,8 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1794667263,
+          "version": "2.2.0",
+          "publishTimestamp": 1795070143,
           "source": {
             "type": "npm"
           },
@@ -648,8 +476,74 @@
         "sortKeys": {}
       },
       "description": {
-        "en": "三思 · 学而时习之 · 举一反三 — a self-learning, transfer-capable, deliberate DSH plugin: source-gated community learning, capability-family lesson transfer, and a pre-execute gate for irreversible actions.",
-        "zh-cn": "三思 · 学而时习之 · 举一反三 — a self-learning, transfer-capable, deliberate DSH plugin: source-gated community learning, capability-family lesson transfer, and a pre-execute gate for irreversible actions."
+        "en": "三思 2.2 · 核心调度器统筹攻防：每轮只走最有价值的一条进攻路径，调研结果缓存复用，减少无效思考。",
+        "zh-cn": "三思 2.2 · 核心调度器统筹攻防：每轮只走最有价值的一条进攻路径，调研结果缓存复用，减少无效思考。"
+      }
+    },
+    {
+      "name": "dsh-context",
+      "title": {
+        "en": "dsh-context",
+        "zh-cn": "dsh-context"
+      },
+      "versions": [
+        {
+          "version": "0.85.1",
+          "publishTimestamp": 1794910649,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+          }
+        }
+      ],
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "verified"
+        ],
+        "sortKeys": {}
+      },
+      "description": {
+        "en": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves.",
+        "zh-cn": "A DeepSeek Harness plugin for context insight and management, with context dashboard and context command, for understanding how the context is made of, and how it evolves."
+      },
+      "author": "bowenliang123",
+      "repository": {
+        "url": "https://github.com/bowenliang123/dsh-context"
+      }
+    },
+    {
+      "name": "dsh-purge",
+      "title": {
+        "en": "dsh-purge",
+        "zh-cn": "dsh-purge"
+      },
+      "versions": [
+        {
+          "version": "1.2.3",
+          "publishTimestamp": 1794300377,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ],
+      "metadata": {
+        "category": "core",
+        "keywords": [],
+        "labels": [
+          "verified"
+        ],
+        "sortKeys": {}
+      },
+      "description": {
+        "en": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
+        "zh-cn": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分"
+      },
+      "repository": {
+        "url": "https://github.com/realMisakaMikoto/dsh-purge"
       }
     }
   ]
